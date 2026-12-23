@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bordl2k6yacqr"]
+
+[node name="World" type="Node3D" unique_id=1387746933]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2116526623]
+transform = Transform3D(0.9999973, 0, -0.0023038324, 0, 1, 0, 0.0023038324, 0, 0.9999973, -2.3399537, -0.10374761, -5.817809)
+use_collision = true
+size = Vector3(17.303162, 1, 24.9917)
